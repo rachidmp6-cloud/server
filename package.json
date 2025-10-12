@@ -1,0 +1,24 @@
+{
+  "name": "dizibox-api",
+  "version": "1.0.0",
+  "description": "Dizibox API Server",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "prod": "NODE_ENV=production node server.js"
+  },
+  "keywords": ["api", "dizi", "tv", "streaming"],
+  "author": "Your Name",
+  "license": "MIT",
+  "dependencies": {
+    "better-sqlite3": "^12.4.1",
+    "body-parser": "^2.2.0",
+    "cors": "^2.8.5",
+    "express": "^4.14.0",
+    "tmdb-ts": "^2.0.2"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
